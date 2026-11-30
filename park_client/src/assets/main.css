@@ -1,0 +1,6 @@
+body { background: #f4f7f2; }
+.navbar-brand i { color: #b9e4a8; }
+.page-title { color: #2e6b30; font-weight: 600; }
+.card-hover { transition: transform .15s, box-shadow .15s; }
+.card-hover:hover { transform: translateY(-3px); box-shadow: 0 .5rem 1rem rgba(0,0,0,.12); }
+.table thead th { background: #2e6b30; color: #fff; }
